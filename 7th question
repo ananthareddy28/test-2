@@ -1,0 +1,38 @@
+[
+    {
+        "name": "Laptop",
+        "price": 55000.00000000001,
+        "category": "Electronics",
+        "quantity": 3
+    },
+    {
+        "name": "Phone",
+        "price": 22000.0,
+        "category": "Electronics",
+        "quantity": 10
+    },
+    {
+        "name": "Book",
+        "price": 550.0,
+        "category": "Education",
+        "quantity": 8
+    },
+    {
+        "name": "Pen",
+        "price": 22.0,
+        "category": "Stationery",
+        "quantity": 0
+    },
+    {
+        "name": "Bag",
+        "price": 1650.0000000000002,
+        "category": "Accessories",
+        "quantity": 2
+    },
+    {
+        "name": "Watch",
+        "price": 3300.0000000000005,
+        "category": "Accessories",
+        "quantity": 6
+    }
+]

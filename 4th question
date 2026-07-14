@@ -1,0 +1,7 @@
+temperatures = [0, 20, 37, 100, 105]
+
+mads = list(map(lambda x: (x * 9 / 5) + 32, temperatures))
+above = list(filter(lambda f: f > 100, mads))
+
+print(mads)
+print(above)

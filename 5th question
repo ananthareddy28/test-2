@@ -1,0 +1,19 @@
+def fibonacci(n):
+    fib = []
+    a = 0
+    b = 1
+    for i in range(n):
+        fib.append(a)
+        a,b = b,a+b
+    return fib 
+print("Using for loop:")
+for num in fibonacci(10):
+    print(num, end=" ")
+print()
+fib = fibonacci(10)
+print("First 4 values:")
+print(fib[0])
+print(fib[1])
+print(fib[2])
+print(fib[3])               
+            
